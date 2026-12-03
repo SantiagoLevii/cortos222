@@ -1,6 +1,6 @@
 # cortos222
 
-Shortcuts de Hyprland de Levi, listos para instalar con un comando.
+Shortcuts de Hyprland de, listos para instalar con un comando.
 Soporta ambos formatos de config: `hyprland.conf` (hyprlang) y `hyprland.lua` (fork Lua).
 
 ## Instalacion
